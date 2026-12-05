@@ -144,3 +144,8 @@ Pour initialiser ou promouvoir un utilisateur au rôle d'administrateur système
 2. **Option Promotion via l'API d'Administration** :
    - Un administrateur connecté peut promouvoir n'importe quel compte au rôle `SYSTEM_ADMIN` via l'interface d'administration ou la route :
      `PUT /api/admin/users/:userId/role` avec le payload `{ "role": "SYSTEM_ADMIN" }`.
+
+
+## Diagrammes d’activité (4 profils)
+
+Les quatre diagrammes d’activité visuels (SVG) documentant les parcours Candidat/Doctorant, Directeur de thèse, Directeur de structure/CED et Administrateur système sont disponibles dans [`docs/diagrammes-activite/`](./docs/diagrammes-activite/), avec un README détaillé et les quatre fichiers SVG affichables directement sur GitHub.
